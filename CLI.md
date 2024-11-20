@@ -1,4 +1,4 @@
-## Flags
+## Overview
 ```
 ebsl file=[file] key=[key] amt=[amount|max]
 ```
@@ -23,6 +23,37 @@ It could be parsed as follows:
 ```
 This would get the first two values of `bottle` (green and blue)\
 This can be parsed through on the user-end using a stream editor like [sed](https://www.gnu.org/software/sed/manual/sed.html) or [awk](https://www.gnu.org/software/gawk/manual/gawk.html).
+
+### `amt`
+The `amt` arg sets the amount of values to get for the key. For example, in `house.ebsl`:
+```
+color=brown
+floor=hardwood,brown
+```
+
+Here, running
+```console
+./ebsl file=house.ebsl key=floor amt=2
+```
+
+would return
+```
+hardwood brown
+```
+
+If `amt` was changed to 1, it would return the first value, `hardwood`.\
+If `amt` is set to more than the amount of values (e.g. 3), the result will vary per system.\
+On certain systems, it would return
+```
+hardwood brown brown
+```
+
+And on other systems, specifically Darwin-based systems, it might return
+```
+hardwood brown  
+```
+
+(Notice the two trailing spaces)
 
 ### `amt=max`
 This gets the maximum amount of values for the key. To use this, however, the line in the file must end in `,`. For example, in `socks.ebsl`:
