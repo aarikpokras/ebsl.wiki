@@ -24,4 +24,18 @@ It could be parsed as follows:
 This would get the first two values of `bottle` (green and blue)\
 This can be parsed through on the user-end using a stream editor like [sed](https://www.gnu.org/software/sed/manual/sed.html) or [awk](https://www.gnu.org/software/gawk/manual/gawk.html).
 
-## The `max` arg
+### `amt=max`
+This gets the maximum amount of values for the key. To use this, however, the line in the file must end in `,`. For example, in `socks.ebsl`:
+```
+socks=puma,nike,adidas,
+```
+
+Then,
+```console
+./ebsl file=socks.ebsl key=socks amt=max
+```
+
+would return
+```
+puma nike adidas
+```
