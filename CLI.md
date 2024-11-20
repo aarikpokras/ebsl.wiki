@@ -7,7 +7,7 @@ ebsl file=[file] key=[key] amt=[amount|max]
 |--|--|--|
 |file|The file to read from|string|
 |key|The key in the file whose values to get|string|
-|amt|The amount of keys to get|int or `max`|
+|amt|Gets the first `amt` values for a given key|int or `max`|
 
 ## Parsing files
 Once compiled, you can use the executable `ebsl` to parse files. For example, in the following file, `hello.ebsl`:
@@ -25,7 +25,7 @@ This would get the first two values of `bottle` (green and blue)\
 This can be parsed through on the user-end using a stream editor like [sed](https://www.gnu.org/software/sed/manual/sed.html) or [awk](https://www.gnu.org/software/gawk/manual/gawk.html).
 
 ### `amt`
-The `amt` arg sets the amount of values to get for the key. For example, in `house.ebsl`:
+The `amt` arg gets the first `amt` values for a given key. For example, in `house.ebsl`:
 ```
 color=brown
 floor=hardwood,brown
