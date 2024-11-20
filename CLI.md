@@ -42,6 +42,9 @@ hardwood brown
 ```
 
 If `amt` was changed to 1, it would return the first value, `hardwood`.\
+
+#### Greater values
+
 If `amt` is set to more than the amount of values (e.g. 3), the result will vary per system.\
 On certain systems, it would return
 ```
