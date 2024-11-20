@@ -1,5 +1,4 @@
 An EBSL file usually looks something like this:
-
 ```
 hello=world
 bottle=green,blue,white,
