@@ -43,20 +43,18 @@ hardwood brown
 
 If `amt` was changed to 1, it would return the first value, `hardwood`.
 
-#### Greater values
-
-If `amt` is set to more than the amount of values (e.g. 3), the result will vary per system.\
-On certain systems, it would return
-```
-hardwood brown brown
-```
-
-And on other systems, specifically Darwin-based systems, it might return
-```
-hardwood brown  
-```
-
-(Notice the two trailing spaces)
+> [!Tip]
+> #### Don't use greater values
+> If `amt` is set to more than the amount of values (e.g. 3), the result will vary per system.\
+> On certain systems, it would return
+> ```
+> hardwood brown brown
+> ```
+> On other systems, specifically Darwin-based systems, it might return
+> ```
+> hardwood brown  
+> ```
+> (Notice the two trailing spaces)
 
 #### `max`
 Using the `amt=max` argument will retrieve the maximum amount of values for a key. For example, consider `apartment.ebsl`:
