@@ -75,7 +75,7 @@ puma nike adidas
 ```
 
 ## Output delimiter
-The output delimiter sets the way the values are separated when output to the console. It can be set by setting the environment variable `EBSL_OUT_DELIM`. However, it must be able to be used by child processes. To do this, use the `export` command.\
+The output delimiter sets the way the values are separated when output to the console. It can be set by setting the environment variable `EBSL_OUT_DELIM`. However, it must be able to be used by child processes, so the `export` command should be used.\
 In the shell, run:
 ```console
 export EBSL_OUT_DELIM=":"
