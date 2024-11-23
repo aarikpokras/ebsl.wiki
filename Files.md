@@ -18,3 +18,4 @@ os=darwin
 > ```
 > blanket = fluffy, warm
 > ```
+> If the format is not followed, EBSL will return extra spaces in between values.
