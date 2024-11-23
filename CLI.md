@@ -59,7 +59,7 @@ hardwood brown
 (Notice the two trailing spaces)
 
 #### `max`
-Setting using the `amt=max` argument will retrieve the maximum amount of values for a key. For example, consider `apartment.ebsl`:
+Using the `amt=max` argument will retrieve the maximum amount of values for a key. For example, consider `apartment.ebsl`:
 ```
 nature=true
 garden=true
