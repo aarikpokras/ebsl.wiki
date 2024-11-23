@@ -54,7 +54,8 @@ If `amt` was changed to 1, it would return the first value, `hardwood`.
 > ```
 > hardwood brown  
 > ```
-> (Notice the two trailing spaces)
+> (Notice the two trailing spaces)\
+> Instead, use `max`.
 
 #### `max`
 Using the `amt=max` argument will retrieve the maximum amount of values for a key. For example, consider `apartment.ebsl`:
