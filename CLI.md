@@ -41,7 +41,7 @@ would return
 hardwood brown
 ```
 
-If `amt` was changed to 1, it would return the first value, `hardwood`.\
+If `amt` was changed to 1, it would return the first value, `hardwood`.
 
 #### Greater values
 
