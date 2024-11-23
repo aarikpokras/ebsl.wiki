@@ -58,20 +58,22 @@ hardwood brown
 
 (Notice the two trailing spaces)
 
-#### `amt=max`
-This gets the maximum amount of values for the key. To use this, however, the line in the file must end in `,`. For example, in `socks.ebsl`:
+#### `max`
+Setting using the `amt=max` argument will retrieve the maximum amount of values for a key. For example, consider `apartment.ebsl`:
 ```
-socks=puma,nike,adidas,
+nature=true
+garden=true
+inside=wifi,landline,television
 ```
 
-Then,
+Running
 ```console
-./ebsl file=socks.ebsl key=socks amt=max
+./ebsl file=apartment.ebsl key=inside amt=max
 ```
 
-would return
+Would return all of the values for `inside`, i.e.
 ```
-puma nike adidas
+wifi landline television
 ```
 
 ## Output delimiter
