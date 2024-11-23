@@ -84,7 +84,7 @@ Where `:` can be left or replaced with your desired delimiter.
 
 Consider the file `computer.ebsl`:
 ```
-computer=mac,macos
+computer=hp,arch
 wallpaper=airport,moving,grey
 ```
 
