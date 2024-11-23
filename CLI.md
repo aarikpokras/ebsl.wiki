@@ -58,7 +58,7 @@ hardwood brown
 
 (Notice the two trailing spaces)
 
-### `amt=max`
+#### `amt=max`
 This gets the maximum amount of values for the key. To use this, however, the line in the file must end in `,`. For example, in `socks.ebsl`:
 ```
 socks=puma,nike,adidas,
