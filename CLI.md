@@ -73,3 +73,26 @@ would return
 ```
 puma nike adidas
 ```
+
+## Output delimiter
+The output delimiter sets the way the values are separated when output to the console. It can be set by setting the environment variable `EBSL_OUT_DELIM`. However, it must be able to be used by child processes. To do this, use the `export` command.\
+In the shell, run:
+```console
+export EBSL_OUT_DELIM=":"
+```
+Where `:` can be left or replaced with your desired delimiter.
+
+Consider the file `computer.ebsl`:
+```
+computer=mac,macos
+wallpaper=airport,moving,grey
+```
+
+Running:
+```console
+./ebsl file=computer.ebsl key=wallpaper amt=3
+```
+with the `:` delimiter would output:
+```
+airport:moving:grey:
+```
