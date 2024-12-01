@@ -1,5 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aarikpokras/ebsl/refs/heads/master/images/ebsl-long.png" width="300" alt="EBSL" />
+If something is wrong here, please [make an issue](https://github.com/aarikpokras/ebsl/issues/new).
 
 </div>
