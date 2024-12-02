@@ -97,3 +97,11 @@ with the `:` delimiter would output:
 ```
 airport:moving:grey:
 ```
+
+## Return codes
+|Code|Case|
+|--|--|
+|0|Success|
+|1|Incorrect command usage|
+|2|File could not be opened|
+|4|`stoi` invalid argument (amt not integer)|
