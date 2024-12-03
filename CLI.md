@@ -103,5 +103,5 @@ airport:moving:grey:
 |--|--|
 |0|Success|
 |1|Incorrect command usage|
-|2|File could not be opened|
+|2|File could not be opened or key could not be found|
 |4|`stoi` invalid argument (amt not integer)|
