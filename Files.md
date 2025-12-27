@@ -6,7 +6,7 @@ bottle=green,blue,white
 os=darwin
 ```
 
-> [!Important]
+> [!Caution]
 > **Make sure your EBSL files follow the `key=value1,value2` format**\
 > Make sure not to have spaces surrounding the equals sign or commas.
 >
